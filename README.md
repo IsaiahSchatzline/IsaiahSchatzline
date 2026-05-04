@@ -45,11 +45,14 @@
 
 ![Full Video Demo](https://github.com/user-attachments/assets/64927eb5-973e-4c96-99d1-ed0d5501390a)
 <br>
-<img width="283" height="631" alt="New Chat" src="https://github.com/user-attachments/assets/36c416ac-f9a5-432a-9c89-4119124f8941" />
-<img width="325" height="631" alt="Thinking" src="https://github.com/user-attachments/assets/e7e871f7-8e01-4a53-abbe-08913709f195" />
-<br>
-<img width="325" height="631" alt="AI Response" src="https://github.com/user-attachments/assets/5aa9ce16-11ab-4608-9bad-eaec996bbf42" />
-<img width="325" height="631" alt="Delete Alert" src="https://github.com/user-attachments/assets/d78054eb-7b7e-482c-a1f3-6f04bbdc068f" />
+<table>
+  <tr>
+    <img width="200" alt="New Chat" src="https://github.com/user-attachments/assets/36c416ac-f9a5-432a-9c89-4119124f8941" />
+    <img width="200" alt="Thinking" src="https://github.com/user-attachments/assets/e7e871f7-8e01-4a53-abbe-08913709f195" />
+    <img width="200" alt="AI Response" src="https://github.com/user-attachments/assets/5aa9ce16-11ab-4608-9bad-eaec996bbf42" />
+    <img width="200" alt="Delete Alert" src="https://github.com/user-attachments/assets/d78054eb-7b7e-482c-a1f3-6f04bbdc068f" />
+  </tr>
+</table>
 
 - <p><b>Engineered</b> an <b>LLM-powered</b> chat experience with structured prompting and conversation context management</p>
 - <p><b>Implemented retrieval-augmented generation (RAG)</b> with <b>embeddings + retrieval</b> to ground responses in reliable sources</p>
@@ -62,11 +65,14 @@
 <h3>MoodMapp (iOS App)</h3>
 <p><i>A Location-Based Mood Journal</i></p>
 
-![New Mood](https://github.com/user-attachments/assets/d54889bc-0796-4750-8555-177970a131a9)
-![Mood Journal](https://github.com/user-attachments/assets/f5a0ff18-5b8d-48f1-9c23-ae0becdfe419)
-<br>
-![Mood Map](https://github.com/user-attachments/assets/5d0e26f5-02d5-4cda-9b8b-28c64655fd86)
-![Mood Swings](https://github.com/user-attachments/assets/d5c97cf2-eb71-4cf5-9aa8-e9530ee12152)
+<table>
+  <style="border-spacing: 12px;" tr>
+      <img src="https://github.com/user-attachments/assets/d54889bc-0796-4750-8555-177970a131a9" width="200"/>
+      <img src="https://github.com/user-attachments/assets/f5a0ff18-5b8d-48f1-9c23-ae0becdfe419" width="200"/>
+      <img src="https://github.com/user-attachments/assets/5d0e26f5-02d5-4cda-9b8b-28c64655fd86" width="200"/>
+      <img src="https://github.com/user-attachments/assets/d5c97cf2-eb71-4cf5-9aa8-e9530ee12152" width="200"/>
+  </tr>
+</table>
 
 - <p><b>Created</b> a location-aware mood journaling experience with <b>MapKit</b> and <b>CoreLocation</b>, surfacing geographic mood patterns</p>
 - <p><b>Implemented client-side AES-GCM encryption</b> in <b>Swift</b> with <b>CryptoKit</b> to protect sensitive journal data before <b>Firestore sync</b></p>
@@ -79,11 +85,14 @@
 <h3>Vacation Planner (Android App)</h3>
 <p><i>Plan your dream vacations and excursions all in one place</i></p>
 
-<img width="283" height="631" alt="StartScreen" src="https://github.com/user-attachments/assets/c42c933d-8faf-41e4-9a3c-0bb0e0b5f3c1" />
-<img width="283" height="631" alt="VacationList" src="https://github.com/user-attachments/assets/9930678c-de01-4e66-9cd0-452c19b4d45d" />
-<br>
-<img width="283" height="631" alt="EditVacationTop" src="https://github.com/user-attachments/assets/537385f3-79d4-43c2-81c8-8fdd240640ac" />
-<img width="283" height="631" alt="EditExcursion" src="https://github.com/user-attachments/assets/a959b7e0-abcb-4159-8e52-3fae1c698e95" />
+<table>
+  <style="border-spacing: 12px;" tr>
+      <img src="https://github.com/user-attachments/assets/c42c933d-8faf-41e4-9a3c-0bb0e0b5f3c1" width="200"/>
+      <img src="https://github.com/user-attachments/assets/9930678c-de01-4e66-9cd0-452c19b4d45d" width="200"/>
+      <img src="https://github.com/user-attachments/assets/537385f3-79d4-43c2-81c8-8fdd240640ac" width="200"/>
+      <img src="https://github.com/user-attachments/assets/a959b7e0-abcb-4159-8e52-3fae1c698e95" width="200"/>
+  </tr>
+</table>
 
 - <p><b>Built</b> a full-featured Vacation Planner app in <b>Kotlin</b> that lets users create trips, manage details, and organize excursions</p>
 - <p><b>Architected</b> a <b>Room + SQLite</b> persistence layer with <b>DAOs</b> to store vacations and excursions, supporting <b>CRUD</b> across screens</p>
@@ -96,7 +105,11 @@
 <h3>Grocery List App (Mobile App)</h3>
 <p><i>An app for users to write, add, and delete grocery items</i></p>
 
-![Grocery List App](https://github.com/user-attachments/assets/b51cacf5-0fd8-4262-8673-df9cb443f19b)
+<table>
+  <style="border-spacing: 12px;" tr>
+      <img src="https://github.com/user-attachments/assets/b51cacf5-0fd8-4262-8673-df9cb443f19b" width="200"/>
+  </tr>
+</table>
 
 - <p><b>Designed</b> responsive layouts and reusable <b>React Native components</b>, optimizing state management with <b>useState</b></p>
 - <p><b>Ensured</b> smooth user input handling using <b>TextInput</b> and maintained seamless interactions with <b>KeyboardAvoidingView</b></p>
