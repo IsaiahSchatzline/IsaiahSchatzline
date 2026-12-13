@@ -133,7 +133,7 @@ Check out my iOS Applications Website: https://schapps.dev
 <br>
 <br>
 
-<h3>Grocery List App (Mobile App)</h3>
+<h3>Grocery List App (React Native)</h3>
 <p><i>An app for users to write, add, and delete grocery items</i></p>
 
 <table>
