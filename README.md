@@ -68,10 +68,10 @@ Check out my iOS Applications Website: https://schapps.dev
 
 <table>
   <style="border-spacing: 12px;" tr>
-      <img src="https://github.com/user-attachments/assets/d54889bc-0796-4750-8555-177970a131a9" width="200"/>
-      <img src="https://github.com/user-attachments/assets/f5a0ff18-5b8d-48f1-9c23-ae0becdfe419" width="200"/>
-      <img src="https://github.com/user-attachments/assets/5d0e26f5-02d5-4cda-9b8b-28c64655fd86" width="200"/>
-      <img src="https://github.com/user-attachments/assets/d5c97cf2-eb71-4cf5-9aa8-e9530ee12152" width="200"/>
+    <img width="200" alt="image" src="https://github.com/user-attachments/assets/bacd6854-5be7-46bf-975f-236e554c2dd4" />
+    <img width="200" alt="image" src="https://github.com/user-attachments/assets/88a94523-7dcb-4e07-9cf0-ecdb8d8be68c" />
+    <img width="200" alt="image" src="https://github.com/user-attachments/assets/01cad170-3a51-40c8-848e-cb0331d8c020" />
+
   </tr>
 </table>
 
