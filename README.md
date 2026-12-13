@@ -18,7 +18,7 @@ Check out my iOS Applications Website: https://schapps.dev
 
 <h2>🍎 Apple App Store Listings:</h2>
 
-<h3>KnightLens: Chess Analysis</h3>
+<h3>♟️ KnightLens: Chess Analysis</h3>
 <p><i>Improve Openings & Playstyle</i></p>
 
 ![App Store Listing]([https://github.com](https://apps.apple.com/us/app/knightlens-chess-analysis/id6763420259))
@@ -44,7 +44,7 @@ Check out my iOS Applications Website: https://schapps.dev
 <br>
 <br>
 
-<h3>RoomRoute: Moving Organizer</h3>
+<h3>📦 RoomRoute: Moving Organizer</h3>
 <p><i>Your move, room by room</i></p>
 
 ![App Store Listing]([https://github.com](https://apps.apple.com/us/app/roomroute-moving-organizer/id6840184427))
@@ -71,7 +71,7 @@ Check out my iOS Applications Website: https://schapps.dev
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
-<h3>MoodMapp (iOS)</h3>
+<h3>🗺️ MoodMapp (iOS)</h3>
 <p><i>A Location-Based Mood Journal</i></p>
 
 <h5>App Store Listing: <i>Coming Soon</i></h5>
@@ -93,7 +93,7 @@ Check out my iOS Applications Website: https://schapps.dev
 <br>
 <br>
 
-<h3>CouncilChat (iOS)</h3>
+<h3>💬 CouncilChat (iOS)</h3>
 <p><i>An AI Church Council Research Chatbot</i></p>
 
 ![Full Video Demo](https://github.com/user-attachments/assets/64927eb5-973e-4c96-99d1-ed0d5501390a)
@@ -115,7 +115,7 @@ Check out my iOS Applications Website: https://schapps.dev
 <br>
 <br>
 
-<h3>Vacation Planner (Android)</h3>
+<h3>🌴 Vacation Planner (Android)</h3>
 <p><i>Plan your dream vacations and excursions all in one place</i></p>
 
 <table>
@@ -135,7 +135,7 @@ Check out my iOS Applications Website: https://schapps.dev
 <br>
 <br>
 
-<h3>Grocery List App (React Native)</h3>
+<h3>🛒 Grocery List App (React Native)</h3>
 <p><i>An app for users to write, add, and delete grocery items</i></p>
 
 <table>
