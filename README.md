@@ -3,10 +3,12 @@ Check out my iOS Applications Website: https://schapps.dev
 
 <h2>😀 About Me:</h2>
 
-<p>I’m an <b>iOS Engineer</b> at <b>Regions Bank</b>, where I contribute to their native iOS application, [Regions Mobile](https://apps.apple.com/us/app/regions-mobile/id417970539). I’m especially passionate about <b>iOS development</b>, building <b>secure, polished software experiences</b>, and creating products that blend strong engineering with meaningful user impact.</p>
+<p>I’m an <b>iOS Engineer</b> at <b>Regions Bank</b>, where I contribute to their native iOS application, <b>Regions Mobile</b>, a 4.9-star banking app serving 2.73M customers. My work spans customer-facing features, app reliability, modernization, and engineering automation. I’m especially passionate about <b>iOS development</b>, building <b>secure, polished software experiences</b>, and creating products that blend strong engineering with meaningful user impact.</p>
 
 <p>I enjoy working at the intersection of <b>product thinking</b>, <b>mobile architecture</b>, and <b>collaborative team culture</b>. Whether I’m shipping SwiftUI features, improving app reliability, or building personal projects in AI and privacy-conscious mobile design, I love creating software that is both thoughtful and useful.</p>
 <br>
+
+![Regions Mobile App Store Listing]([url](https://apps.apple.com/us/app/regions-mobile/id417970539))
 
 <h2>🤖 Tech Stack:</h2>
 <p><b>Programming:</b> Swift, SwiftUI, Swift Concurrency, UIKit, Kotlin, Java, SQLite, Python, JavaScript, HTML, CSS</p>
