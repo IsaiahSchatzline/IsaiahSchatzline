@@ -14,12 +14,13 @@ Check out my iOS Applications Website: https://schapps.dev
 <p><b>Tools & Services:</b> Xcode, Android Studio, VSCode, Claude/Codex CLI, GitHub, CI/CD, Firebase Firestore, Datadog, JIRA, Figma, Notion</p>
 <br>
 
-<h2>👨‍💻 Software Development Projects:</h2>
+<h2>🍎 Apple App Store Listings:</h2>
 
-<h3>KnightLens: Chess Analysis (iOS App)</h3>
+<h3>KnightLens: Chess Analysis</h3>
 <p><i>Improve Openings & Playstyle</i></p>
 
-![App Store Listing]([https://github.com/user-attachments/assets/64927eb5-973e-4c96-99d1-ed0d5501390a](https://apps.apple.com/us/app/knightlens-chess-analysis/id6763420259))
+![App Store Listing]([https://github.com](https://apps.apple.com/us/app/knightlens-chess-analysis/id6763420259))
+
 <br>
 <table>
   <tr>
@@ -41,7 +42,56 @@ Check out my iOS Applications Website: https://schapps.dev
 <br>
 <br>
 
-<h3>CouncilChat (iOS App)</h3>
+<h3>RoomRoute: Moving Organizer</h3>
+<p><i>Your move, room by room</i></p>
+
+![App Store Listing]([https://github.com](https://apps.apple.com/us/app/roomroute-moving-organizer/id6840184427))
+
+
+<br>
+<table>
+  <tr>
+      <img width="200" alt="image" src="https://github.com/user-attachments/assets/1b6f77e3-b5cc-4754-8e08-3159fd31002a" />
+      <img width="200" alt="image" src="https://github.com/user-attachments/assets/6f3e4290-97a2-496a-8d9b-45e384dcfbaf" />
+      <img width="200" alt="image" src="https://github.com/user-attachments/assets/7ac4d50d-02d9-4d1a-ad50-42ea75e58bd9" />
+  </tr>
+</table>
+
+- <p>Published a <b>SwiftUI</b> moving organizer with draggable room maps, inventory search, and packing progress reports</p>
+
+- <p>Prevented stale-device overwrites with <b>Firestore</b> revision-checked transactions and <b>Firebase Auth</b> account isolation</p>
+
+- <p>Architected a <b>MVVM</b> codebase with <b>protocol-based repositories</b> and <b>dependency injection</b>, separating UI, business rules, and persistence</p>
+
+- <p>Standardized save/cancel controls and <b>async error handling</b> across 4 editors using <b>reusable SwiftUI components</b> and shared action state</p>
+<br>
+<br>
+
+<h2>👨‍💻 Software Development Projects:</h2>
+
+<h3>MoodMapp (iOS)</h3>
+<p><i>A Location-Based Mood Journal</i></p>
+
+<h5>App Store Listing: <i>Coming Soon</i></h5>
+
+<table>
+  <style="border-spacing: 12px;" tr>
+    <img width="200" alt="image" src="https://github.com/user-attachments/assets/bacd6854-5be7-46bf-975f-236e554c2dd4" />
+    <img width="200" alt="image" src="https://github.com/user-attachments/assets/88a94523-7dcb-4e07-9cf0-ecdb8d8be68c" />
+    <img width="200" alt="image" src="https://github.com/user-attachments/assets/01cad170-3a51-40c8-848e-cb0331d8c020" />
+
+  </tr>
+</table>
+
+- <p><b>Created</b> a location-aware mood journaling experience with <b>MapKit</b> and <b>CoreLocation</b>, surfacing geographic mood patterns</p>
+- <p><b>Implemented client-side AES-GCM encryption</b> in <b>Swift</b> with <b>CryptoKit</b> to protect sensitive journal data before <b>Firestore sync</b></p>
+- <p><b>Enforced</b> verified-email <b>Firebase Auth</b> sessions and <b>reauthentication</b> in Swift for sensitive account actions</p>
+- <p><b>Stored</b> per-user encryption keys in the <b>iOS Keychain</b> in Swift and synced legacy keys for <b>cross-device access</b></p>
+- <p><b>Built</b> an interactive <b>SwiftUI circumplex</b> using <b>valence-arousal coordinates</b> and <b>Euclidean distance</b> to infer mood</p>
+<br>
+<br>
+
+<h3>CouncilChat (iOS)</h3>
 <p><i>An AI Church Council Research Chatbot</i></p>
 
 ![Full Video Demo](https://github.com/user-attachments/assets/64927eb5-973e-4c96-99d1-ed0d5501390a)
@@ -63,27 +113,7 @@ Check out my iOS Applications Website: https://schapps.dev
 <br>
 <br>
 
-<h3>MoodMapp (iOS App)</h3>
-<p><i>A Location-Based Mood Journal</i></p>
-
-<table>
-  <style="border-spacing: 12px;" tr>
-    <img width="200" alt="image" src="https://github.com/user-attachments/assets/bacd6854-5be7-46bf-975f-236e554c2dd4" />
-    <img width="200" alt="image" src="https://github.com/user-attachments/assets/88a94523-7dcb-4e07-9cf0-ecdb8d8be68c" />
-    <img width="200" alt="image" src="https://github.com/user-attachments/assets/01cad170-3a51-40c8-848e-cb0331d8c020" />
-
-  </tr>
-</table>
-
-- <p><b>Created</b> a location-aware mood journaling experience with <b>MapKit</b> and <b>CoreLocation</b>, surfacing geographic mood patterns</p>
-- <p><b>Implemented client-side AES-GCM encryption</b> in <b>Swift</b> with <b>CryptoKit</b> to protect sensitive journal data before <b>Firestore sync</b></p>
-- <p><b>Enforced</b> verified-email <b>Firebase Auth</b> sessions and <b>reauthentication</b> in Swift for sensitive account actions</p>
-- <p><b>Stored</b> per-user encryption keys in the <b>iOS Keychain</b> in Swift and synced legacy keys for <b>cross-device access</b></p>
-- <p><b>Built</b> an interactive <b>SwiftUI circumplex</b> using <b>valence-arousal coordinates</b> and <b>Euclidean distance</b> to infer mood</p>
-<br>
-<br>
-
-<h3>Vacation Planner (Android App)</h3>
+<h3>Vacation Planner (Android)</h3>
 <p><i>Plan your dream vacations and excursions all in one place</i></p>
 
 <table>
